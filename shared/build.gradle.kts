@@ -53,5 +53,5 @@ android {
 
 dependencies {
     // Host JVM secp256k1 so commonTest runs as Android unit tests on the build machine
-    "testImplementation"("fr.acinq.secp256k1:secp256k1-kmp-jni-jvm:0.24.0")
+    "testImplementation"("fr.acinq.secp256k1:secp256k1-kmp-jni-jvm:0.25.0")
 }
