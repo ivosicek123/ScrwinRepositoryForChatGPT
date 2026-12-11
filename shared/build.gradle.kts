@@ -32,7 +32,7 @@ kotlin {
         }
         androidMain.dependencies {
             // Native secp256k1 for Android (bitcoin-kmp's JVM artifact needs a JNI backend)
-            implementation("fr.acinq.secp256k1:secp256k1-kmp-jni-android:0.24.0")
+            implementation("fr.acinq.secp256k1:secp256k1-kmp-jni-android:0.25.0")
             implementation("io.ktor:ktor-client-okhttp:$ktorVersion")
         }
         iosMain.dependencies {
