@@ -2555,9 +2555,9 @@ starlette==1.8.0 \
     --hash=sha256:1565dc0b35d5737a271ed1e0e04e949f4e81198799f216d2667b0a0fb9cf9522 \
     --hash=sha256:dfdd6b29c26483288088d990eee59631dedadd66ce20d203402a7ca8e3c4656f
     # via fastapi
-stellar-sdk==16.1.0 \
-    --hash=sha256:68394217692ec95c91e776701b576c7ee7ad0ce49ceedfa8f14e00d49376d469 \
-    --hash=sha256:cabeca39762ba247c0f9b5d5e2be1e849c81f6bf0cb3932a9633955732341d6e
+stellar-sdk==17.0.2 \
+    --hash=sha256:19295aa92c33f0d1bc226fa8f40832d42d591bf09f37be20f0e185c8ce0b7d4e \
+    --hash=sha256:3314d68fdcd58fd4a2668856ca6768bc5c49ada005739593d78f2d902b5705d8
     # via -r requirements.txt
 tomli==2.5.0 \
     --hash=sha256:069435bd5480429b98c5e5afb02ab21c219b6f0064680671c6dc0d46817346ea \
