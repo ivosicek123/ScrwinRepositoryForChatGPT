@@ -4,7 +4,7 @@ plugins {
     application
 }
 
-val ktorVersion = "3.1.3"
+val ktorVersion = "3.6.3"
 
 kotlin { jvmToolchain(17) }
 
