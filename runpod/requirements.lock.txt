@@ -1707,9 +1707,9 @@ opentelemetry-api==1.45.1 \
     #   opentelemetry-exporter-otlp-proto-http
     #   opentelemetry-sdk
     #   opentelemetry-semantic-conventions
-opentelemetry-exporter-http-transport[requests]==0.66b1 \
-    --hash=sha256:2f95404bdee7f9d2d529c7de56c7bd86d014d774d8fbf137810e0167f8a492bf \
-    --hash=sha256:443080203bf52586ce0b2ad901e8951c61833eab1aa539ae6f1f16fe9e8e7952
+opentelemetry-exporter-http-transport[requests]==0.67b2 \
+    --hash=sha256:028d48b43a204239f703361310256562f93632de60123f11c349c65376b74f99 \
+    --hash=sha256:4760070e15a3ae62ecbd82f3ac0534237330afb88972935c271ddae44a762564
     # via opentelemetry-exporter-otlp-proto-http
 opentelemetry-exporter-otlp-common==0.66b1 \
     --hash=sha256:00ff8592c3a7cb729ff3fdc7ffa12372c243bdf2163e80c180994d0c7bd83ee9 \
