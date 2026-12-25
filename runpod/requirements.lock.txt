@@ -2638,9 +2638,9 @@ tqdm-loggable==0.4.1 \
     --hash=sha256:49123ffcb2deb948edb7121d7e09a6008914e0d0333154f060e435deba9e547a \
     --hash=sha256:e3b394a6fc85a1b1b0dad52a63ac926ecb3b478acf4f4bae570d9189f00ab91d
     # via runpod
-typer==0.27.3 \
-    --hash=sha256:d0396f770a560ab1b0a8504e13b5f254b728cedb05c61cf0359e944e50ce8901 \
-    --hash=sha256:e50022f28b82a86313e54501317a1db64bf8f8d036ff8cfe5ca7e47675454aff
+typer==0.29.4 \
+    --hash=sha256:263ada9e3ccb6a12d5d40daaf0d1e7410d8fc34d1db6866fe75b3aecccb5e2de \
+    --hash=sha256:e28fb5e6b0c64359149bd670a79d3b3bd201136613ea94c85ef84c6c86e17ce6
     # via
     #   fastapi-cli
     #   fastapi-cloud-cli
