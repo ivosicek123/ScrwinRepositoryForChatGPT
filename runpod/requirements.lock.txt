@@ -866,9 +866,9 @@ fastapi[all]==0.143.0 \
     # via
     #   -r requirements.txt
     #   runpod
-fastapi-cli[standard]==0.0.32 \
-    --hash=sha256:38024d2345275e1b37ce8848727a580d84901b570e96b3256d9d36a9a5039424 \
-    --hash=sha256:8dcc286fa32f01bbd3f65dd09cfd5a2540ed5f2230b77db7fd30978d6165f3c4
+fastapi-cli[standard]==0.0.35 \
+    --hash=sha256:612ad1d25e28c427ab6c9e74bc00093a5969c3edb6a0d60839b0ad8713146fae \
+    --hash=sha256:81bf6e05d796e2ba5d8fde405d2f38b335cf302946d69c63a545530d74cbbfeb
     # via fastapi
 fastapi-cloud-cli==0.26.0 \
     --hash=sha256:5fd64c26228c8ead803461e8b58ae64ffd586e960d97ab1fc848efac2d9539be \
